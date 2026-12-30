@@ -14,10 +14,10 @@ On Windows, run the commands in **Git Bash**. Start Docker Desktop first.
 
 ## 1. Download
 
-Replace `YOUR-USERNAME` with the owner of this repository.
+Replace `nkenglefac-commits` with the owner of this repository.
 
 ```bash
-git -c core.autocrlf=false clone https://github.com/YOUR-USERNAME/phpnuxbill.git
+git -c core.autocrlf=false clone https://github.com/nkenglefac-commits/phpnuxbill.git
 cd phpnuxbill
 git config core.autocrlf false
 cd docker
